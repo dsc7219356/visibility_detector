@@ -1,0 +1,21 @@
+name: visibility_detector
+version: 0.4.0+3
+description: >
+  A widget that detects the visibility of its child and notifies a callback.
+  Fork of google/flutter.widgets' visibility_detector with allocation and
+  retention fixes (see "Fork changes" in README).
+repository: https://github.com/dsc7219356/visibility_detector
+homepage: https://github.com/dsc7219356/visibility_detector
+issue_tracker: https://github.com/dsc7219356/visibility_detector/issues
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.1.0-0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
